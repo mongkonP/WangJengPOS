@@ -1,0 +1,238 @@
+﻿{
+   "CodeGenerationMode": 4,
+   "ContextClassName": "WangJengPOSDBContext",
+   "ContextNamespace": null,
+   "FilterSchemas": false,
+   "IncludeConnectionString": false,
+   "IrregularWords": null,
+   "MinimumProductVersion": "2.6.1774",
+   "ModelNamespace": null,
+   "OutputContextPath": null,
+   "OutputPath": "Models",
+   "PluralRules": null,
+   "PreserveCasingWithRegex": true,
+   "ProjectRootNamespace": "WangJengPOS.Infrastructure",
+   "Schemas": null,
+   "SelectedHandlebarsLanguage": 2,
+   "SelectedToBeGenerated": 0,
+   "SingularRules": null,
+   "T4TemplatePath": null,
+   "Tables": [
+      {
+         "Name": "[dbo].[AuditLogs]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CashClosingDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CashClosings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CashRegisters]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CashShifts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CashTransactions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Categories]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[CustomerGroups]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Customers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Employees]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[GoodsReceiptDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[GoodsReceipts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PaymentMethods]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Permissions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ProductBarcodes]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ProductPrices]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Products]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[ProductUnitConversions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PromotionCategories]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PromotionProducts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Promotions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PurchaseOrderDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[PurchaseOrders]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[RolePermissions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Roles]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SaleCancellations]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SaleDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SalePayments]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SaleReturnDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SaleReturnPayments]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SaleReturns]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Sales]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockAdjustmentDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockAdjustments]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockBalances]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockCountDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockCounts]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockTransactions]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockTransferDetails]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[StockTransfers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Suppliers]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[SystemSettings]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[TaxRates]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Units]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[UserRoles]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Users]",
+         "ObjectType": 0
+      },
+      {
+         "Name": "[dbo].[Warehouses]",
+         "ObjectType": 0
+      }
+   ],
+   "UiHint": null,
+   "UncountableWords": null,
+   "UseAsyncStoredProcedureCalls": true,
+   "UseBoolPropertiesWithoutDefaultSql": false,
+   "UseDatabaseNames": true,
+   "UseDatabaseNamesForRoutines": true,
+   "UseDateOnlyTimeOnly": true,
+   "UseDbContextSplitting": false,
+   "UseDecimalDataAnnotationForSprocResult": true,
+   "UseFluentApiOnly": true,
+   "UseHandleBars": false,
+   "UseHierarchyId": false,
+   "UseInflector": true,
+   "UseInternalAccessModifiersForSprocsAndFunctions": false,
+   "UseLegacyPluralizer": false,
+   "UseManyToManyEntity": false,
+   "UseNoDefaultConstructor": false,
+   "UseNoNavigations": false,
+   "UseNoObjectFilter": false,
+   "UseNodaTime": false,
+   "UseNullableReferences": false,
+   "UsePrefixNavigationNaming": false,
+   "UseSchemaFolders": false,
+   "UseSchemaNamespaces": false,
+   "UseSpatial": false,
+   "UseT4": false,
+   "UseT4Split": false,
+   "UseTypedTvpParameters": true
+}
